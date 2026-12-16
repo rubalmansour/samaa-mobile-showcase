@@ -57,6 +57,9 @@ scenario, not a real-world security investigation.
 
 https://github.com/user-attachments/assets/957c8444-bcf4-43f6-b367-19128580460c
 
+*Academic cybersecurity case study based on a fictional
+e-commerce company. Visualizations are illustrative,
+and security controls are proposed recommendations.*
 ## Project Documentation
 
 This repository serves as a public project showcase.

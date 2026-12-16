@@ -1,5 +1,5 @@
 # Samaa Mobile — Cybersecurity Risk Assessment
-
+![Samaa Mobile Project Cover](SAMAA_Thumbnail.png)
 **Cybersecurity | Risk Assessment & Security Policy Analysis**
 
 Effat University — Computer Science | Fall 2026

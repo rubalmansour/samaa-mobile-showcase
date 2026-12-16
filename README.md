@@ -7,9 +7,16 @@ Effat University — Computer Science | Fall 2026
 ## Project Overview
 
 Samaa Mobile is a collaborative academic cybersecurity
-project focused on assessing security risks, evaluating
-security policies, and developing risk mitigation
-strategies for a mobile application.
+case study focused on a fictional e-commerce company
+based in Jeddah, Saudi Arabia.
+
+The project applies qualitative and quantitative risk
+assessment methods to evaluate information security
+risks and recommend appropriate security controls
+aligned with NIST CSF 2.0.
+
+All findings are based on a hypothetical business
+scenario, not a real-world security investigation.
 
 ## Project Scope
 
@@ -31,6 +38,12 @@ strategies for a mobile application.
 - Technical Documentation
 - Security Reporting
 - Team Collaboration
+- NIST Cybersecurity Framework (CSF 2.0)
+- Qualitative and Quantitative Risk Analysis
+- Financial Risk Assessment (SLE & ALE)
+- Cost–Benefit Analysis
+- Residual Risk Evaluation
+- Risk Register Development
 
 ## My Contribution
 

@@ -55,6 +55,8 @@ scenario, not a real-world security investigation.
 
 ## Video Presentation
 
+https://github.com/user-attachments/assets/957c8444-bcf4-43f6-b367-19128580460c
+
 ## Project Documentation
 
 This repository serves as a public project showcase.
